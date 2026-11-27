@@ -4,21 +4,21 @@ All notable changes to this project are documented here. Versions follow [Semant
 
 ## [Unreleased]
 
-### Fixed
-- The FOMOD now installs its Data folders in lowercase (`scripts/`, `seq/`, `sound/`, `sound/voice/`). The game opens them by their lowercase names. On Linux (Proton), a Data folder that also holds a capitalised copy of one of them from another mod is read only from the exact-case folder, so the compiled scripts, the SEQ file or the voice files could go unread. Nothing changes on Windows, where folder case does not matter. No FormIDs changed.
+## [0.2.0] - 2026-11-26
 
-## [0.2.0] - Unreleased (local review build)
-
-Not yet played in game. Built and checked by the automated build only.
+Early beta, not yet playtested in game.
 
 ### Added
-- **The King of Worms.** Mannimarco, the lich who would steal Arkay's dominion over death, is a rival and not a prince. He has no favor, blessing or gift track and never offers tasks.
+- **The King of Worms**, thanks to ulric36 for the suggestion. Mannimarco, the lich who would steal Arkay's dominion over death, is a rival and not a prince. He has no favor, blessing or gift track and never offers tasks.
   - **Menace** (`BOO_WormMenace`, 0 to 100): every finished prince task adds `BOO_WormGain` (15), or `BOO_WormDeathGain` (25) for Namira and Molag Bal. When it reaches `BOO_WormThreshold` (50), a message says a worm-eaten page has appeared and he has sent a thrall. The contract-satisfied box notes when the menace crosses into a new stage.
   - **The thrall hunt** (`BOO_WormHunt`): at 50+ menace, with no task running, the Ledger menu shows *The King of Worms*. The hunt is a radiant kill task near a dungeon against a necromancer boss (Thrall of the King of Worms, Worm Acolyte or Hand of Mannimarco). It counts as the one active task. The reward is the usual task gold, menace reset to 0 and one more thrall slain, with no favor changes. Abandoning costs no favor and leaves the menace unchanged.
   - **Gnawed pages**: while menace is at 100, prince tasks give half favor (rounded down) and the payout box says so.
   - **Amulet of the Worm's Bane**: a one-time gift for the third thrall slain (Restoration +15%, vanilla silver necklace model, worn and on the ground).
   - *Favor of the princes* ends with the menace, its stage (Unnoticed, Watching, Hunting, Gnawing) and the number of thralls slain.
 - Console tunables `BOO_WormGain`, `BOO_WormDeathGain` and `BOO_WormThreshold`.
+
+### Fixed
+- The FOMOD now installs its Data folders in lowercase (`scripts/`, `seq/`, `sound/`, `sound/voice/`). The game opens them by their lowercase names. On Linux (Proton), a Data folder that also holds a capitalised copy of one of them from another mod is read only from the exact-case folder, so the compiled scripts, the SEQ file or the voice files could go unread. Nothing changes on Windows, where folder case does not matter. No FormIDs changed.
 
 ### Notes
 - Namira was already a full prince before 0.2.0. She was checked end to end and is unchanged, except that her tasks now feed the King of Worms.
